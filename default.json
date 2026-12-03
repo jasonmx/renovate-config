@@ -10,6 +10,11 @@
     "before 6am on monday"
   ],
   "timezone": "Europe/London",
+  "osvVulnerabilityAlerts": true,
+  "dependencyDashboardOSVVulnerabilitySummary": "unresolved",
+  "lockFileMaintenance": {
+    "enabled": true
+  },
   "pre-commit": {
     "enabled": true
   },
